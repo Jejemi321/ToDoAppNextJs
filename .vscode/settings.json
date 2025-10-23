@@ -1,0 +1,7 @@
+{
+	"i18next.i18nPaths": "/Users/user/Desktop/Web/todoapp/lib/i18n",
+	"i18n-ally.extract.parsers.babel": {},
+	"i18n-ally.localesPaths": ["./translations"], // E.g. "./messages"
+	"i18n-ally.keystyle": "nested",
+	"css.lint.unknownAtRules": "ignore"
+}

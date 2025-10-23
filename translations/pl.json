@@ -1,0 +1,20 @@
+{
+	"hello": "Cześć",
+	"toDo": "Do zrobienia",
+	"add": "dodaj",
+	"projects": "Projekty",
+	"project": "Projekt",
+	"save": "Zapisz",
+	"project_name": "Nazwa projektu",
+	"task": "zadanie",
+	"medium": "Średni",
+	"low": "Niski",
+	"high": "Wysoki",
+	"priority": "Priorytet",
+	"edit": "Edycja",
+	"cancel": "Anuluj",
+	"delete": "Usuń",
+	"delete_project": "Usuń projekt",
+	"edit_project": "Edytuj projekt",
+	"delete_project_confirm": "Czy na pewno chcesz usunąć ten projekt? Tej akcji nie można cofnąć."
+}
